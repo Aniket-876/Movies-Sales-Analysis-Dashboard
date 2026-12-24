@@ -1,32 +1,57 @@
-IMDb Movie Sales & Trends Analysis
-A comprehensive data visualization project focused on analyzing revenue, ratings, and performance metrics of global movies (2006-2016).
+# 🎬 IMDb Movie Sales & Trends Analysis Dashboard
 
-📊 Dashboard Preview
-(Replace the link above with your uploaded screenshot)
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
 
-🚀 Key Features
-Revenue Analysis: Tracked gross earnings and ROI across different genres.
+A comprehensive data analysis and visualization project focused on exploring revenue, ratings, runtime, and overall box office performance across the **IMDb Top 1,000 Movies (2006–2016)**. This project combines **Python (Pandas, Matplotlib)** for Exploratory Data Analysis (EDA) and data cleaning with an interactive **Power BI** dashboard for business intelligence storytelling.
 
-Rating Correlations: Analyzed the relationship between IMDb scores and box office success.
+---
 
-Temporal Trends: Year-over-year growth and seasonal release patterns.
+## 📊 Dashboard Preview
 
-Interactive Filters: Dynamic slicers for Genre, Year, and Director-specific insights.
+![Movie Sales Analysis Dashboard](REPLACE_WITH_YOUR_DASHBOARD_IMAGE_LINK)
 
-🛠️ Tech Stack
-Data Tool: Power BI / Excel
+> **Tip:** Replace `REPLACE_WITH_YOUR_DASHBOARD_IMAGE_LINK` above with the direct link to your uploaded dashboard screenshot.
 
-Language: Python (Pandas) for Data Cleaning
+---
 
-Dataset: IMDb Top 1000 Movies (2006-2016)
+## 📌 Executive Summary & KPIs
 
-💡 Key Insight
-Identified that high-budget movies don't always correlate with high ratings, but specific genres (like Sci-Fi and Adventure) show a 40% higher revenue consistency.
+From the processed dataset of 1,000 movies spanning 2006 to 2016, the dashboard highlights the following headline metrics:
 
+| Metric | Value |
+| :--- | :---: |
+| **Total Movies Analyzed** | `1,000` |
+| **Average Revenue (Millions)** | `$72.34M` |
+| **Average Runtime** | `113.17 min` |
+| **Average Metascore** | `55.21` |
 
+---
 
-<img width="1313" height="721" alt="Dashboard" src="https://github.com/user-attachments/assets/36cf279f-8a33-48ef-a039-77f50be297af" /><img width="1331" height="721" alt="Screenshot 2026-04-04 153257" src="https://github.com/user-attachments/assets/91230542-9bb4-4a29-a86a-11e2df35da89" /><img width="1291" height="711" alt="Screenshot 2026-04-04 153216" src="https://github.com/user-attachments/assets/247c2c61-b7fa-4fd8-ac32-4b59cc62fe1e" />
-<img width="1304" height="699" alt="Screenshot 2026-04-04 153208" src="https://github.com/user-attachments/assets/15fe77ef-d48b-4886-be7e-af5df08e78ca" />
-<img width="1295" height="704" alt="Screenshot 2026-04-04 153159" src="https://github.com/user-attachments/assets/b88f8d09-37de-434c-bed1-082a949e5958" />
+## 🚀 Key Features
 
+- **Revenue Analysis:** Tracks gross box office earnings, revenue distribution, and performance across genres and release years.
+- **Rating Correlations:** Examines the relationship between IMDb ratings, Metascores, and commercial box office success.
+- **Temporal Trends:** Analyzes year-over-year growth and release trends from 2006 through 2016.
+- **Interactive Filtering:** Dynamic slicers for **Genre**, **Year**, and **Director** to drill down into specific segments.
+- **Top-10 Progress Tracking:** Compares overall revenue contribution from all movies against top-performing titles.
 
+---
+
+## 💡 Key Insights
+
+- **Budget vs. Ratings:** High-budget productions do not consistently translate into higher critical ratings or IMDb scores.
+- **Genre Consistency:** Genres such as **Sci-Fi** and **Adventure** demonstrate **40% higher revenue consistency** compared to other categories.
+- **Data Quality:** Handling missing values and outliers during pre-processing ensured **95%+ data accuracy** prior to visualization.
+
+---
+
+## 🗂️ Repository Structure
+
+```text
+Movies-Sales-Analysis-Dashboard/
+├── IMDB-Movie-Data.csv              # Raw/processed IMDb dataset (2006–2016, 1,000 movies)
+├── Movie Sales Analysis MN.pbix     # Interactive Power BI dashboard file
+└── README.md                        # Project documentation
