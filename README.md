@@ -240,15 +240,7 @@ cd Movies-Sales-Analysis-Dashboard
 - Add a documented data dictionary and refresh instructions.
 - Publish a view-only dashboard link, if an appropriate hosting option is available.
 
-## 👨‍💻 Author
-
-**Aniket Chaudhari**  
-B.Tech – Computer Science and Engineering  
-Data Analytics | Power BI | SQL | Python
-
-- **GitHub:** [Aniket-876](https://github.com/Aniket-876)
-- **Project Repository:** [Movies-Sales-Analysis-Dashboard](https://github.com/Aniket-876/Movies-Sales-Analysis-Dashboard)
-- **Email:** [aniketchaudhari6985@gmail.com](mailto:aniketchaudhari6985@gmail.com)
+)
 
 ---
 
